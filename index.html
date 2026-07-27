@@ -13,119 +13,70 @@
 body {
     font-family: Georgia, serif;
     background-color:#fff5fa;
-    color:#4b2942;
     margin:30px;
 }
 
 
-/* Creates BEFORE and AFTER side-by-side layout */
+/* FORCES SIDE-BY-SIDE COLUMNS */
 .container {
+
     display:grid;
-    grid-template-columns:1fr 1fr;
+
+    grid-template-columns: 1fr 1fr;
+
     gap:30px;
-}
 
-
-/* Both columns */
-.column {
-    padding:25px;
-    border-radius:20px;
-}
-
-
-/* BEFORE version */
-.before {
-    background-color:white;
-    border:2px solid #ddd;
-}
-
-
-/* AFTER version */
-.styled {
-    background-color:#fff0f6;
-    border:2px solid #e8a1bd;
-    box-shadow:0px 5px 15px rgba(100,50,80,.2);
-}
-
-
-h1 {
-    text-align:center;
-    color:#9b3d70;
-}
-
-
-h2 {
-    color:#c05a88;
-    border-bottom:2px solid #f3b6cc;
-    padding-bottom:8px;
-}
-
-
-/* Required styling techniques */
-
-.indent {
-    text-indent:40px;
-}
-
-
-.center {
-    text-align:center;
-}
-
-
-.right {
-    text-align:right;
-}
-
-
-.highlight {
-    background-color:#ffb1d2;
-    padding:5px;
-    border-radius:8px;
-}
-
-
-.quote {
-    background:#ffe0ec;
-    border-left:6px solid #b03060;
-    padding:15px;
-    margin:20px;
-    font-style:italic;
-}
-
-
-.narrow {
-    width:80%;
-}
-
-
-hr {
-    border:2px solid #f3b6cc;
-}
-
-
-img {
-    width:80%;
-    display:block;
-    margin:auto;
-    border-radius:25px;
-    border:8px solid #ffd1df;
-}
-
-
-iframe {
     width:100%;
-    border-radius:15px;
+
+    align-items:start;
+
 }
 
 
-ul {
-    background:#ffeaf3;
-    padding:20px;
-    border-radius:15px;
+/* BOTH COLUMNS */
+.column {
+
+    padding:25px;
+
+    border-radius:20px;
+
 }
 
-    }
+
+/* LEFT SIDE */
+.before {
+
+    background-color:white;
+
+    border:2px solid #cccccc;
+
+}
+
+
+/* RIGHT SIDE */
+.after {
+
+    background-color:#fff0f6;
+
+    border:2px solid #e8a1bd;
+
+}
+
+
+/* Column labels */
+.version-title {
+
+    text-align:center;
+
+    color:#9b3d70;
+
+    background-color:#ffe0ec;
+
+    padding:12px;
+
+    border-radius:15px;
+
+}
 
 </style>
 
@@ -135,7 +86,7 @@ ul {
     <body>
       <div class="container">
         <!----LEFT SIDE--->
-        <div class="column">
+        <div class="column before">
 <h1>Drunkorexia in Sexual Minority College Students</h1>
          
 <h2>Introduction</h2>
@@ -164,7 +115,7 @@ ul {
         </div>
 
 <---RIGHT SIDE--->
-<div class="column styled">
+<div class="column after">
      
       <h1>Drunkorexia in Sexual Minority College Students</h1>
    <img src="https://www.eatingdisorderhope.com/nitropack_static/mMpjAgqsuoZkyHIiWvadsclgQjqarRQK/assets/images/optimized/rev-8450f0e/www.eatingdisorderhope.com/wp-content/uploads/2025/07/helpline-naed.png" alt="National Alliance for Eating Disorders Helpline">
@@ -178,7 +129,7 @@ ul {
 
 
 <h2 class="right">Drunkorexia</h2>
-<p><span class="highlight"><strong>Drunkorexia is defined by a group of behaviors intended to minimize caloric intake to maximize levels of alcohol intoxication.</strong></span> Individuals will plan or modify their diet on drinking days via disordered eating behaviors (DEB) such as skipping meals, exercising, or purging, to save calories for a night of alcohol consumption.  The 364 participants of Simon et al.’s study were 72% female and 89% identified as white (2021). Drive for thinness and alcohol coping motives were found to be positively associated with drunkorexia, revealing a component of the thin ideal connected to drunkorexia behavior as well as the desire to increase intoxication. Most significantly, drunkorexia was associated with alcohol-related outcomes, though results suggest internalization of the thin ideal and drinking to cope with negative affect are risk factors associated with drunkorexia.</p>
+<p><strong>Drunkorexia is defined by a group of behaviors intended to minimize caloric intake to maximize levels of alcohol intoxication.</strong> Individuals will plan or modify their diet on drinking days via disordered eating behaviors (DEB) such as skipping meals, exercising, or purging, to save calories for a night of alcohol consumption.  The 364 participants of Simon et al.’s study were 72% female and 89% identified as white (2021). Drive for thinness and alcohol coping motives were found to be positively associated with drunkorexia, revealing a component of the thin ideal connected to drunkorexia behavior as well as the desire to increase intoxication. Most significantly, drunkorexia was associated with alcohol-related outcomes, though results suggest internalization of the thin ideal and drinking to cope with negative affect are risk factors associated with drunkorexia.</p>
 <h2>Maladaptive Schemas</h2>
 <p>Gerges et al.’s (2022) study on the role of early maladaptive schemas (EMSs) and drunkorexia in Lebanese adults makes a similar connection between likelihood of self-injurious behavior and psychopathology. Conducting a cross-sectional study of 256 Lebanese participants (203 men and 55 women with an average age of 26), the participants voluntarily took a questionnaire measuring sociodemographic variables, motives behind drunkorexia and drunkorexia behaviors, how one drinks when drunkorexia fails, drunkorexia during an alcohol consumption event, drunkorexia-related behaviors that are experienced after alcohol consumption, and a young schema questionnaire. </p>
 <h2>Emotional Deprivation</h2>
